@@ -22,7 +22,7 @@ The input file (`perin.csv`, 8,072 records, 22 fields) contains individual-level
 - Package versions are written to `outputs/run_manifest.json` and `outputs/requirements.txt` at the end of each run. Copy them into this deposit.
 
 ## Licence and citation
-Add the licence you choose (for example MIT) and cite the Zenodo DOI in the manuscript: [DOI to be inserted].
+licence: and DOI in the manuscript: [DOI to be inserted].
 
 
 ## Notes
